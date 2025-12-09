@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-space-black: #03040b;
+  --color-deep-space: #000205;
+  --color-holo-blue: #00e5ff;
+  --color-sith-red: #ff0033;
+  --color-star-white: #f0f0ff;
+}
+
+body {
+  background-color: var(--color-deep-space);
+  color: var(--color-star-white);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-space-black);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1a1b26;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-holo-blue);
+}
+
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+  }
+  .border-glow {
+    box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+  }
+}
